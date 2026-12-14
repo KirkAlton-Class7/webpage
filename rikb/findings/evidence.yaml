@@ -1,0 +1,6 @@
+evidence:
+  - id: EVID-001
+    source_kind: git_tree
+    revision: d1126c14b80e77ebe9cbcbd57d1f63cf374b6444
+    observed_at: "2026-12-14T02:51:07+00:00"
+    observation: 3 tracked paths outside RIKB and host skill directories.

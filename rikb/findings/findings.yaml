@@ -1,0 +1,6 @@
+findings:
+  - id: FIND-001
+    statement: No conventional root README was identified in the analyzed revision.
+    evidence:
+      - EVID-001
+    severity: low

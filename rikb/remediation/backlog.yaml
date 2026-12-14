@@ -1,0 +1,4 @@
+remediations:
+  - id: REM-001
+    finding: FIND-001
+    action: Confirm the intended onboarding entry point and document it at the repository root.
